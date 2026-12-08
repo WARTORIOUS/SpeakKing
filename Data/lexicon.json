@@ -1,0 +1,44 @@
+[
+  {
+    "find": "dwbeck.com",
+    "replace": "D W Beck dot com",
+    "case_sensitive": false,
+    "whole_word": false
+  },
+  {
+    "find": "Ofcom",
+    "replace": "Off-com",
+    "case_sensitive": false,
+    "whole_word": true
+  },
+  {
+    "find": "C2PA",
+    "replace": "C 2 P A",
+    "case_sensitive": true,
+    "whole_word": true
+  },
+  {
+    "find": "iSat",
+    "replace": "eye-Sat",
+    "case_sensitive": true,
+    "whole_word": true
+  },
+  {
+    "find": "WCAG",
+    "replace": "W-CAG",
+    "case_sensitive": true,
+    "whole_word": true
+  },
+  {
+    "find": "B2B",
+    "replace": "B to B",
+    "case_sensitive": true,
+    "whole_word": true
+  },
+  {
+    "find": "SMEs",
+    "replace": "S M Es",
+    "case_sensitive": true,
+    "whole_word": true
+  }
+]

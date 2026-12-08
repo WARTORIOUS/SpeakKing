@@ -1,0 +1,13 @@
+{
+  "theme": "Light",
+  "voice": "bm_george",
+  "pitch": 0.0,
+  "speed": 1.0,
+  "volume": 1.0,
+  "model_tier": "fp32",
+  "clean_markdown": true,
+  "monitor_clipboard": true,
+  "font_size": 11,
+  "show_properties": true,
+  "custom_voices": {}
+}
